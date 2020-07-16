@@ -5,4 +5,4 @@ Whenever I run into an issue, have a question/problem that I am unsure of, or ot
 
 Stay tuned for more! 😜 
 
-See [[My research methods|research-methods]]
+See [my research methods](./my-research-methods)
