@@ -1,0 +1,1 @@
+- Flexbox is applied to elements that are in effect containers, the styling then works on direct children only.

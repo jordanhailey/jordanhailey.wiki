@@ -1,0 +1,4 @@
+- Firefox Dev Tools
+	- Recommended browser dev tools for [[css]] 
+	- A cool dev playground: https://mozilladevelopers.github.io/playground/
+- Chrome Dev Tools recommended for [[javascript]]
