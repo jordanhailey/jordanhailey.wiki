@@ -2,10 +2,10 @@
 
 ## Welcome to my development knowledge base
 ### My mission
-- [[learn-in-public]] by filling this repository with problems I encounter, questions I have, my research, and examples of development techniques to solve my problems / answer my questions. I want this repo to become my personal cliffnotes, and I want to record my growth as a developer.
+- I am to [[learn-in-public]] through this repository by tracking problems I encounter, questions I have, my research, and examples of development techniques to solve my problems / answer my questions. I want this repo to become my personal "cliffnotes", and I want to record my growth as a developer.
 
 ### My method
-- Developers (especially on the front-end of apps & websites) are artists, and scientists; so I will be trying different techniques to find my personal style while also relying on a light version of [[the-scientific-method-as-a-developer]] to better understand why certain things work the way they do. I will take notes and record my findings here, occasionally I will also share my findings on my personal blog ( #TODO ).
+- Developers (especially on the front-end of apps & websites) are artists, and scientists; so I will be trying different techniques to find my personal style while also relying on a light version of the scientific method (see [[the-scientific-method-as-a-developer]]) to better understand why certain things work the way they do. I will take notes and record my findings here, occasionally I will also share my findings on my personal blog ( #TODO ).
 
 ### My goals
 - Become familiar with React, Gatsby, and Next.js
