@@ -1,2 +1,3 @@
 #bio 
-Creator of [[linux]] and [[git]]
+
+- Creator of [[linux]] and [[git]]
